@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Saltloom</title>
+  <link rel="icon" href="data:,">
+  <style>
+    html, body { margin: 0; height: 100%; background: #14202b; overflow: hidden; }
+    body { display: grid; place-items: center; }
+    canvas#yard {
+      width: min(100vw, calc(100vh * 16 / 9));
+      height: auto;
+      aspect-ratio: 16 / 9;
+      background: #14202b;
+      touch-action: none;
+      cursor: crosshair;
+    }
+    body.shot { display: block; }
+    body.shot canvas#yard { width: 1280px; height: 720px; }
+  </style>
+</head>
+<body>
+  <canvas id="yard" width="1280" height="720"></canvas>
+  <script src="vendor/matter.min.js"></script>
+  <script type="module" src="src/boot.js"></script>
+</body>
+</html>
